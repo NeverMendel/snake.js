@@ -49,7 +49,7 @@ SnakeGraphic.prototype.setApple = function(pos) {
 
 SnakeGraphic.prototype.setScore = function(score) {
   this.ctx.font = '30px Arial';
-  this.ctx.fillStyle = 'black';
+  this.ctx.fillStyle = 'violet';
   this.ctx.fillRect(0, 0, 200, 30);
   this.ctx.fillStyle = 'yellow';
   this.ctx.fillText(score, 10, 30);
@@ -62,7 +62,7 @@ SnakeGraphic.prototype.setScore = function(score) {
 SnakeGraphic.prototype.draw = function(snake) {
   //remove the old snake (fill the old snake with black)
   for (var i = 0; i < this.oldSnake.length; i++) {
-    this.fillCell(this.oldSnake[i], 'black');
+    this.fillCell(this.oldSnake[i], 'violet');
   }
   //draw the new snake
   this.oldSnake = snake.slice();
