@@ -6,7 +6,7 @@
 function Snake(field = { x: 20, y: 20 }) {
   this.field = field;
   this.respawn();
-}
+} 
 
 /**
  * Return the positions of the snake
@@ -47,6 +47,29 @@ Snake.prototype.move = function() {
 
   this.checkDeath();
 };
+
+
+
+
+
+function update() {
+    snake.move();
+
+    if (snake.isDead()) {
+        // This line makes the pop-up appear
+        document.getElementById("good").style.display = "flex";
+        return; // Stop moving the snake
+    }
+    
+    // ... rest of your drawing code ...
+}
+
+
+
+
+
+
+
 
 /**
  * Grow the snake by one
@@ -107,6 +130,7 @@ Snake.prototype.isAlive = function() {
   return this.alive;
 };
 
+
 /**
  * Return true if the snake is dead, false otherwise
  * @return {boolean} true if the snake is dead, false otherwise
@@ -155,3 +179,5 @@ function getRandomDirection() {
 
   return { x: x, y: y };
 }
+
+
