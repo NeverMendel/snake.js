@@ -3,7 +3,7 @@
  * @constructor
  * @param {{x:Number, y: Number}} field, size of the field
  */
-function Snake(field = { x: 20, y: 20 }) {
+function Snake(field = { x: 50, y: 50 }) {
   this.field = field;
   this.respawn();
 }
@@ -84,7 +84,7 @@ Snake.prototype.checkDeath = function() {
  */
 Snake.prototype.respawn = function() {
   this.alive = true;
-  this.size = 3;
+  this.size = 5;
   this.direction = getRandomDirection();
   this.snake = [
     {
