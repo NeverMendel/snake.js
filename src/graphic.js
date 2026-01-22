@@ -62,7 +62,7 @@ SnakeGraphic.prototype.setScore = function(score) {
 SnakeGraphic.prototype.draw = function(snake) {
   //remove the old snake (fill the old snake with black)
   for (var i = 0; i < this.oldSnake.length; i++) {
-    this.fillCell(this.oldSnake[i], 'black');
+    this.fillCell(this.oldSnake[i], 'violet');
   }
   //draw the new snake
   this.oldSnake = snake.slice();
