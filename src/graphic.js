@@ -49,7 +49,7 @@ SnakeGraphic.prototype.setApple = function(pos) {
 
 SnakeGraphic.prototype.setScore = function(score) {
   this.ctx.font = '30px Arial';
-  this.ctx.fillStyle = 'black';
+  this.ctx.fillStyle = 'violet';
   this.ctx.fillRect(0, 0, 200, 30);
   this.ctx.fillStyle = 'yellow';
   this.ctx.fillText(score, 10, 30);
